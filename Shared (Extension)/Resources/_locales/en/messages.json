@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "AYON Wind Forecast",
+        "description": "The display name for the extension."
+    },
+    "extension_description": {
+        "message": "This is AYON Wind Forecast. You should tell us what your extension does here.",
+        "description": "Description of what the extension does."
+    }
+}
